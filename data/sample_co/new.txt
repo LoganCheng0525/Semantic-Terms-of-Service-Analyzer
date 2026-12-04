@@ -1,0 +1,41 @@
+SYNTHETIC SAMPLE POLICY (made up for testing, not a real company)
+
+Information We Collect
+
+We collect the information you give us when you create an account, such as your name, email address, and password.
+
+We collect information about how you use the service, including the pages you visit, the features you use, your device identifiers, and your precise location.
+
+How We Use Your Information
+
+We use your information to provide, maintain, and improve the service.
+
+We will send you service announcements by email. You can opt out of marketing emails at any time.
+
+Sharing Your Information
+
+We may share your personal information with advertising partners and other third parties, who may use it for their own marketing purposes.
+
+Your Content
+
+You keep ownership of the content you upload. You grant us a worldwide, royalty-free, perpetual license to use, modify, and distribute your content, including to train our machine learning models.
+
+Data Retention
+
+We may retain your personal information for as long as necessary for our business purposes, including after you delete your account.
+
+Disputes
+
+Any dispute arising from these terms will be resolved by binding individual arbitration. You waive your right to participate in a class action or jury trial.
+
+Changes to These Terms
+
+We may update these terms at any time. Continued use of the service after an update means you accept the new terms.
+
+Contact
+
+If you have any questions about this policy, contact us at privacy@example.com.
+
+Artificial Intelligence Features
+
+Our service may use automated systems to make decisions about your account, including suspending accounts that appear to violate our policies.
