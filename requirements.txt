@@ -1,0 +1,7 @@
+sentence-transformers>=3.0
+streamlit>=1.46
+litellm>=1.70
+tenacity>=8.0
+pandas>=2.0
+pydantic>=2.0
+pytest>=8.0
